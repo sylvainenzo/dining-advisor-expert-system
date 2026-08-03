@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Nairobi Street Kitchen",
+    "cuisine": "Mixed",
+    "price_range": 2,
+    "location": "Westlands",
+    "vegetarian_friendly": true,
+    "halal": true,
+    "good_for": ["casual", "family"],
+    "group_seating": 20,
+    "rating": 4.6
+  },
+  {
+    "name": "Talisman",
+    "cuisine": "Fusion",
+    "price_range": 3,
+    "location": "Karen",
+    "vegetarian_friendly": true,
+    "halal": false,
+    "good_for": ["date", "business", "family"],
+    "group_seating": 15,
+    "rating": 4.8
+  },
+  {
+    "name": "Sonford Fish & Chips",
+    "cuisine": "Fast Food",
+    "price_range": 1,
+    "location": "CBD",
+    "vegetarian_friendly": false,
+    "halal": true,
+    "good_for": ["casual"],
+    "group_seating": 4,
+    "rating": 3.9
+  },
+  {
+    "name": "CJ's Restaurant",
+    "cuisine": "Mixed",
+    "price_range": 2,
+    "location": "CBD",
+    "vegetarian_friendly": true,
+    "halal": true,
+    "good_for": ["casual", "business", "family"],
+    "group_seating": 12,
+    "rating": 4.5
+  },
+  {
+    "name": "Mercado Mexican Kitchen",
+    "cuisine": "Fusion",
+    "price_range": 3,
+    "location": "Westlands",
+    "vegetarian_friendly": true,
+    "halal": true,
+    "good_for": ["date", "business"],
+    "group_seating": 10,
+    "rating": 4.7
+  },
+  {
+    "name": "Cultiva Farm",
+    "cuisine": "Fusion",
+    "price_range": 3,
+    "location": "Karen",
+    "vegetarian_friendly": true,
+    "halal": false,
+    "good_for": ["date", "casual"],
+    "group_seating": 15,
+    "rating": 4.9
+  },
+  {
+    "name": "Kilimanjaro Jamia",
+    "cuisine": "Mixed",
+    "price_range": 2,
+    "location": "CBD",
+    "vegetarian_friendly": true,
+    "halal": true,
+    "good_for": ["casual", "business", "family"],
+    "group_seating": 25,
+    "rating": 4.4
+  },
+  {
+    "name": "Fogo Gaucho",
+    "cuisine": "Mixed",
+    "price_range": 3,
+    "location": "Westlands",
+    "vegetarian_friendly": false,
+    "halal": false,
+    "good_for": ["business", "family"],
+    "group_seating": 30,
+    "rating": 4.6
+  },
+  {
+    "name": "Tin Roof Cafe",
+    "cuisine": "Mixed",
+    "price_range": 2,
+    "location": "Karen",
+    "vegetarian_friendly": true,
+    "halal": true,
+    "good_for": ["casual", "date"],
+    "group_seating": 8,
+    "rating": 4.5
+  },
+  {
+    "name": "Zen Garden",
+    "cuisine": "Fusion",
+    "price_range": 3,
+    "location": "Westlands",
+    "vegetarian_friendly": true,
+    "halal": false,
+    "good_for": ["date", "business", "family"],
+    "group_seating": 40,
+    "rating": 4.5
+  },
+  {
+    "name": "Al Yousuf",
+    "cuisine": "Mixed",
+    "price_range": 1,
+    "location": "CBD",
+    "vegetarian_friendly": false,
+    "halal": true,
+    "good_for": ["casual"],
+    "group_seating": 6,
+    "rating": 4.1
+  },
+  {
+    "name": "KFC Woodvale Grove",
+    "cuisine": "Fast Food",
+    "price_range": 1,
+    "location": "Westlands",
+    "vegetarian_friendly": false,
+    "halal": true,
+    "good_for": ["casual", "family"],
+    "group_seating": 8,
+    "rating": 4.0
+  },
+  {
+    "name": "Burger King Hub",
+    "cuisine": "Fast Food",
+    "price_range": 1,
+    "location": "Karen",
+    "vegetarian_friendly": false,
+    "halal": true,
+    "good_for": ["casual", "family"],
+    "group_seating": 10,
+    "rating": 3.8
+  },
+  {
+    "name": "Highland Fast Food",
+    "cuisine": "Fast Food",
+    "price_range": 1,
+    "location": "CBD",
+    "vegetarian_friendly": false,
+    "halal": false,
+    "good_for": ["casual"],
+    "group_seating": 2,
+    "rating": 3.5
+  }
+]
