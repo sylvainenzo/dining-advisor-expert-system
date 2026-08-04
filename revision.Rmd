@@ -1,0 +1,71 @@
+---
+title: "revision"
+output:
+  html_document:
+    df_print: paged
+  word_document: default
+  pdf_document: default
+date: "2026-07-22"
+---
+QUESTION 3
+```{r data-setup, include=FALSE}
+x <- c(1,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0)
+y <- c(8.1,7.8,8.5,9.8,9.5,8.9,8.6,10.2,9.3,9.2,10.5)
+sugar_data <- data.frame(Temperature = x, Converted_Sugar = y)
+```
+
+## i. Least squares regression line
+
+```{r regression-model}
+model <- lm(Converted_Sugar ~ Temperature, data = sugar_data)
+summary(model)
+```
+
+```{r scatterplot}
+plot(sugar_data$Temperature, sugar_data$Converted_Sugar,
+     main = "Converted Sugar vs Temperature",
+     xlab = "Temperature", ylab = "Converted Sugar",
+     pch = 19)
+abline(model, col = "red")
+```
+
+## iii. Correlation test (also confirms part ii, since t-values match)
+
+```{r correlation-test}
+cor.test(sugar_data$Temperature, sugar_data$Converted_Sugar)
+```
+we carried out a correlation test to determine if there is a significant linear relationship between temperature and converted sugar. The correlation coefficient is 0.75, indicating a strong positive linear relationship. The p-value is less than 0.05, so we reject the null hypothesis and conclude that there is a significant linear relationship between temperature and converted sugar.
+
+
+
+QUESTION 2
+``` {r sign test}
+x=sum(dbinom(0:3, size=10, prob=0.5))
+2*x
+```
+We carried out a sign test to see We Fail to reject the null hypothesis at the 5% significance level, our p_value is greater than 0.05. There isn't enough evidence to say the trimmer's median operating time differs from 1.8 hours.
+
+
+
+QUESTION 1
+```{r chi square test}
+# Chi-square test for independence
+obs <- matrix(c(60, 54, 46, 41,
+                 40, 44, 53, 57),
+              nrow = 2, byrow = TRUE)
+rownames(obs) <- c("Yes", "No")
+colnames(obs) <- c("18-24", "25-34", "35-49", "50-64")
+
+chisq.test(obs)
+```
+we carried out a test of independence to determine if there is a significant association between age group and support for legalizing marijuana The chi-square test yielded a p-value of 0.04589, which is less than the significance level of 0.05. Therefore, we reject the null hypothesis and conclude that there is a significant association between age group and support for or against  legalizing marijuana.
+
+
+
+```{r wilcoxon tes}
+
+
+```
+
+
+  

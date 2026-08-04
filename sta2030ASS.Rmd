@@ -1,0 +1,89 @@
+---
+title: "sta2030ASS"
+output:
+  html_document:
+    df_print: paged
+  word_document: default
+  pdf_document: default
+date: "2026-08-03"
+---
+
+```{r setup, include=FALSE}
+#NUMBER 1 
+library(readxl)
+sdata <- read.csv("/Users/user/Downloads/student+performance/student/student-por.csv", sep = ";")
+View(sdata)
+
+#NUMBER 2
+#a)
+nrow(sdata)
+# 649 observations
+#b)
+ncol(sdata)
+# 33 variables 
+#c)
+#G3 is the response variable and studytime is the explanatory variable
+#d)
+data$studytime <- factor(data$studytime)
+
+#NUMBER 3
+table(sdata$studytime)
+
+aggregate(G3 ~ studytime,data=sdata,mean)
+
+aggregate(G3 ~ studytime, data = sdata, sd)
+
+#NUMBER 4 
+boxplot(G3 ~ studytime, data = sdata,
+        main = "boxplot of final grades by studytime", 
+        xlab = "Studytime", 
+        ylab = "G3")
+
+#NUMBER 5
+#Students with higher studytime tend to have a higher average of final grades.
+
+#NUMBER 6 
+#Null Hypothesis (H0)
+# the hypotheses is all means are equal.
+# m_1=m_2=m_3=m_4
+#implying Study time has no effect.
+# alternative hypothesis (HA)
+# at least one mean is different.
+
+#NUMBER 7 
+model <- aov(G3 ~ studytime, data = data)
+summary(model)
+TukeyHSD(model)
+#NUMBER 8
+#a) degree of freedom 
+
+
+#b)sum of squares
+SSB = 1.5*10^3
+SSE = 1.2*10^4
+#c) mean square
+MS= SSB/df1 = 1.5*10^3/3 = 500
+
+#d)F-statistic
+F = MSB/MSE = 500/1.2*10^4 = 0.0417
+
+#e) p-value
+p-value = 0.0001
+
+#NUMBER 9
+#At the 5% significance level, 
+#there is sufficient evidence to 
+#conclude that average final examination grades differ among the study time categories.
+
+#NUMBER 10
+TukeyHSD(model)
+
+
+#Study time category 1 differed significantly from categories 2, 3, and 4. 
+#Students who studied more than 5 hours per week generally achieved higher final grades 
+
+#NUMBER 11
+```
+
+  For the boxplot we noticed that students with higher study time tend to have a higher average of final grades. The ANOVA test results showed a significant difference in the means of final grades across different study time categories, leading us to reject the null hypothesis. The Tukey HSD post-hoc test further revealed that students in study time category 1 had significantly lower final grades compared to those in categories 2, 3, and 4, indicating that increased study time is associated with better academic performance.
+so the anova tale basically shows that all the means are not equal and the tukey test shows that the means of category 1 is significantly different from the other categories. soit gives further detail.

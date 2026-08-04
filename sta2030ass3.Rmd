@@ -1,0 +1,51 @@
+---
+title: "sta2030ass3"
+output:
+  word_document: default
+  pdf_document: default
+  html_document: default
+date: "2026-08-04"
+---
+
+```{r setup, include=FALSE}
+library(readxl)
+sdata <- read.csv("/Users/user/Downloads/student+performance/student/student-por.csv", sep = ";")
+#a)
+nrow(sdata)
+
+#b)
+ncol(sdata)
+
+#c) G3 is the response variable and studytime is the explanatory variable
+
+#d)
+sdata$studytime <- factor(sdata$studytime)
+
+table(sdata$studytime)
+
+aggregate(G3 ~ studytime, data = sdata, mean)
+
+aggregate(G3 ~ studytime, data = sdata, sd)
+
+boxplot(G3 ~ studytime, data = sdata,
+        main = "Boxplot of final grades by studytime", 
+        xlab = "Studytime", 
+        ylab = "G3")
+
+model <- aov(G3 ~ studytime, data = sdata)
+summary(model)
+
+# Sum of squares
+SSB = 1.5 * 10^3
+SSE = 1.2 * 10^4
+
+# Mean square
+MS = SSB / 3
+
+# F-statistic
+F_stat = 500 / (1.2 * 10^4)
+
+# p-value
+p_val = 0.0001
+TukeyHSD(model)
+```
